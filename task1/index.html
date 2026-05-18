@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 1 | Garima sapkota - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .bio {
+      background: rgba(0, 0, 0, 0.2);
+      padding: 1.2rem;
+      border-radius: 1rem;
+      margin: 1rem 0 1.5rem 0;
+      font-size: 1rem;
+      line-height: 1.6;
+      border: none;
+    }
+    .hobby-list, .skill-list {
+      margin-left: 1.2rem;
+      margin-top: 0.25rem;
+    }
+    .hobby-list li, .skill-list li {
+      margin: 0.6rem 0;
+    }
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #3b82f6;
+      background: #1e2a3a;
+      margin-bottom: 0.75rem;
+    }
+    .edu-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(10, 15, 31, 0.5);
+      border-radius: 0.8rem;
+      overflow: hidden;
+      margin: 1rem 0;
+    }
+    .edu-table th, .edu-table td {
+      padding: 0.9rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(45, 58, 94, 0.6);
+    }
+    .edu-table th {
+      background: #1e2a47;
+      color: #a5f3fc;
+      font-weight: 600;
+    }
+    .edu-table tr:last-child td {
+      border-bottom: none;
+    }
+    .date-time {
+      background: #111827;
+      padding: 0.6rem 1.2rem;
+      border-radius: 3rem;
+      font-family: monospace;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      border: 1px solid #2d3a5e;
+    }
+    .date-time::before {
+      content: "🕒";
+    }
+  </style>
+</head>
+
+<body>
+<div class="content-wrapper">
+  <h1 style="color: #3b82f6; font-size: 2.4rem; margin-bottom: 0.25rem;">
+    Garima sapkota
+  </h1>
+
+  <div class="bio">
+    <p>
+      Hi, I'm Garima — a BICTE 3rd semester student who loves crafting clean, functional web experiences.
+      I'm deeply into UI design, open source, and modern JavaScript. Always exploring, always building.
+    </p>
+  </div>
+
+  <div class="flex-row">
+    <div class="flex-col">
+      <h3>Hobbies</h3>
+      <ol class="hobby-list">
+        <li>Reading Books</li>
+        <li>Travelling</li>
+        <li>Exploring philosophy</li>
+      </ol>
+
+      <h3 style="margin-top: 1.5rem;">Skills</h3>
+      <ul class="skill-list">
+        <li>HTML5 / CSS3 / JavaScript</li>
+        <li>SQL and Query</li>
+        <li>UI/UX prototyping</li>
+      </ul>
+    </div>
+
+    <div class="flex-col text-center">
+      <img class="profile-photo" src="./photo.jpg" alt="Profile photo">
+      <div><strong>Garima sapkota</strong></div>
+      <div style="margin: 0.75rem 0;">
+        <a href="https://www.natgeotv.com/" target="_blank" rel="noopener">
+          My favorite website: NatGeo TV
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <h3>Education</h3>
+  <table class="edu-table">
+    <thead>
+      <tr>
+        <th>Education Level</th>
+        <th>Institution Name</th>
+        <th>Year</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>SEE</td><td>Shree Prembasti Secondary School</td><td>2020</td></tr>
+      <tr><td>+2 (Management)</td><td>Aroma English Secondary School</td><td>2021</td></tr>
+      <tr><td>Bachelor (BICTE)</td><td>Birendra Multiple Campus</td><td>2024–Present</td></tr>
+    </tbody>
+  </table>
+
+  <div class="text-center">
+    <span class="date-time" id="liveDateTime">--/--/---- --:--:--</span>
+  </div>
+</div>
+
+<script>
+  window.onload = function () {
+    alert("Welcome to Garima's Portfolio!");
+
+    function updateDateTime() {
+      const now = new Date();
+      const formatted = now.toLocaleString();
+      document.getElementById("liveDateTime").innerText = formatted;
+    }
+
+    updateDateTime(); 
+    setInterval(updateDateTime, 1000); 
+  };
+</script>
+
+</body>
+</html>
